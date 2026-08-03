@@ -129,3 +129,6 @@ This operation permanently deletes local claims, documents, messages, and audit 
 ## Production notes
 
 Do not deploy this repository with demo credentials, SQLite, local bearer tokens, or local file handling for real policyholder information. Before production use, implement enterprise SSO/MFA, encrypted object storage, PostgreSQL, malware scanning, asynchronous workers, managed secrets, immutable audit retention, PHI redaction, authorization scope controls, monitoring, and the LangGraph/RAG architecture described in [MEDISHIELD_DOCUMENT_INTAKE_TECHNICAL_DESIGN.md](MEDISHIELD_DOCUMENT_INTAKE_TECHNICAL_DESIGN.md).
+
+## Screens
+https://github.com/soniabhishek324/MediShield/wiki/MediShield-User-and-Staff-Flow
